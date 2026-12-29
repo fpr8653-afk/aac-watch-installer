@@ -1,0 +1,11 @@
+esptool legacy flasher stub v1.11.1 (GPL-2.0-or-later)
+https://github.com/espressif/esptool-legacy-flasher-stub/releases/tag/v1.11.1
+SHA256 f056a3f717178c6ec6f66a4560e32b23d180c67119dbb9d1da774845b49c2bfc
+
+esp-flasher-stub v2.0.0 (Apache-2.0 OR MIT)
+https://github.com/espressif/esp-flasher-stub/releases/tag/v2.0.0
+SHA256 a25044c6c7d6a78716c9867ec7233d90b8c2347568a3afd67b4de02c35ce0d75
+
+esp-stub-lib pinned submodule 91e85dc3b84abdaf398773170c237e7056ce0906
+https://github.com/espressif/esp-stub-lib/tree/91e85dc3b84abdaf398773170c237e7056ce0906
+SHA256 4033ed186d0ad5af9af434438ba5accbd9774bb5ad17e3b1b6971befe6611c46

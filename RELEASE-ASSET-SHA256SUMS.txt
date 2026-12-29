@@ -1,0 +1,3 @@
+085f3af61186eb6680e992cc426c48d86a1d989266576de2ad46d5d167d59507  AAC-Watch-Installer-0.2.2-Mac-arm64-beta.dmg
+252b3030a05028a53009fe8c3807e98ae3ca36e939eef818c0dab3ec2271fba4  AAC-Watch-Installer-0.2.2-Mac-arm64-beta.zip
+be76e64952524468b7437d5e5219471f82d954c3ed2264573cdd7fc8fbd96fda  AAC-Watch-Installer-0.2.2-Mac-Source.zip

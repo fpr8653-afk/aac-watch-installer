@@ -1,0 +1,244 @@
+[
+  {
+    "package": "altgraph",
+    "version": "0.17.5",
+    "artifact": "altgraph-0.17.5-py2.py3-none-any.whl",
+    "sha256": "f3a22400bce1b0c701683820ac4f3b159cd301acab067c51c653e06961600597",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/7e/f8/97fdf103f38fed6792a1601dbc16cc8aac56e7459a9fff08c812d8ae177a/altgraph-0.17.5.tar.gz",
+      "sha256": "c87b395dd12fabde9c99573a9749d67da8d29ef9de0125c7f536699b4a9bc9e7",
+      "name": "altgraph-0.17.5.tar.gz"
+    }
+  },
+  {
+    "package": "cffi",
+    "version": "2.1.1",
+    "artifact": "cffi-2.1.1-cp312-cp312-macosx_11_0_arm64.whl",
+    "sha256": "f81b3b8f3d4e343550fa4baa0e479bba9f2d29ce9c2e9b51d1ce1718d7442fcf",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz",
+      "sha256": "dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be",
+      "name": "cffi-2.1.1.tar.gz"
+    }
+  },
+  {
+    "package": "click",
+    "version": "8.5.1",
+    "artifact": "click-8.5.1-py3-none-any.whl",
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/45/37/edbf1b0707709013c0cf2e8317e03d97ed29bf4cac709fe328904ae92a38/click-8.5.1.tar.gz",
+      "sha256": "9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4",
+      "name": "click-8.5.1.tar.gz"
+    }
+  },
+  {
+    "package": "cryptography",
+    "version": "51.0.1",
+    "artifact": "cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl",
+    "sha256": "bd30acaa76c9f3a0037cb2a9250558bf207b98b9fc97dc1322654986f8a789c2",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/e5/a7/3c9b78fd33e9c264b88fb9233dba784eb3516c892386b404f93e4cb5c68b/cryptography-51.0.1.tar.gz",
+      "sha256": "1f763c5bcb70bd3edcf94ba085ea576de3e1f8ca77703b7c06838a67762d7483",
+      "name": "cryptography-51.0.1.tar.gz"
+    }
+  },
+  {
+    "package": "esp-pylib",
+    "version": "1.2.1",
+    "artifact": "esp_pylib-1.2.1-py3-none-any.whl",
+    "sha256": "fb05017676200e38dc182013c994e62d9088d377081c88562e14a2f5aaae6456",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/b7/f1/f01bc72408264940589976e1973ca0c978fdc77ef377cca01a0cc42c9418/esp_pylib-1.2.1.tar.gz",
+      "sha256": "c0854cc57b86e2745e9f7ac820d5d5e8a9f2c2d93caf12623c419b8d08d852f6",
+      "name": "esp_pylib-1.2.1.tar.gz"
+    }
+  },
+  {
+    "package": "esptool",
+    "version": "5.7.0",
+    "artifact": "esptool-5.7.0.tar.gz",
+    "sha256": "cc5e66bfa7e0e01ac814c12618abf56e2d793d92827820f65755c6c128034da5",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/5d/73/0b88aaf4e40cd8a18294ac79fe7cbc8730c027f2567dd324d954a814df38/esptool-5.7.0.tar.gz",
+      "sha256": "cc5e66bfa7e0e01ac814c12618abf56e2d793d92827820f65755c6c128034da5",
+      "name": "esptool-5.7.0.tar.gz"
+    }
+  },
+  {
+    "package": "intelhex",
+    "version": "2.3.0",
+    "artifact": "intelhex-2.3.0-py2.py3-none-any.whl",
+    "sha256": "87cc5225657524ec6361354be928adfd56bcf2a3dcc646c40f8f094c39c07db4",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/66/37/1e7522494557d342a24cb236e2aec5d078fac8ed03ad4b61372586406b01/intelhex-2.3.0.tar.gz",
+      "sha256": "892b7361a719f4945237da8ccf754e9513db32f5628852785aea108dcd250093",
+      "name": "intelhex-2.3.0.tar.gz"
+    }
+  },
+  {
+    "package": "macholib",
+    "version": "1.16.4",
+    "artifact": "macholib-1.16.4-py2.py3-none-any.whl",
+    "sha256": "da1a3fa8266e30f0ce7e97c6a54eefaae8edd1e5f86f3eb8b95457cae90265ea",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/10/2f/97589876ea967487978071c9042518d28b958d87b17dceb7cdc1d881f963/macholib-1.16.4.tar.gz",
+      "sha256": "f408c93ab2e995cd2c46e34fe328b130404be143469e41bc366c807448979362",
+      "name": "macholib-1.16.4.tar.gz"
+    }
+  },
+  {
+    "package": "markdown-it-py",
+    "version": "4.4.0",
+    "artifact": "markdown_it_py-4.4.0-py3-none-any.whl",
+    "sha256": "54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz",
+      "sha256": "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503",
+      "name": "markdown_it_py-4.4.0.tar.gz"
+    }
+  },
+  {
+    "package": "mdurl",
+    "version": "0.1.2",
+    "artifact": "mdurl-0.1.2-py3-none-any.whl",
+    "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/d6/54/cfe61301667036ec958cb99bd3efefba235e65cdeb9c84d24a8293ba1d90/mdurl-0.1.2.tar.gz",
+      "sha256": "bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba",
+      "name": "mdurl-0.1.2.tar.gz"
+    }
+  },
+  {
+    "package": "packaging",
+    "version": "26.4",
+    "artifact": "packaging-26.4-py3-none-any.whl",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz",
+      "sha256": "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a",
+      "name": "packaging-26.4.tar.gz"
+    }
+  },
+  {
+    "package": "pycparser",
+    "version": "3.12",
+    "artifact": "pycparser-3.12-py3-none-any.whl",
+    "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz",
+      "sha256": "f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6",
+      "name": "pycparser-3.12.tar.gz"
+    }
+  },
+  {
+    "package": "pygments",
+    "version": "2.21.1",
+    "artifact": "pygments-2.21.1-py3-none-any.whl",
+    "sha256": "25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz",
+      "sha256": "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d",
+      "name": "pygments-2.21.1.tar.gz"
+    }
+  },
+  {
+    "package": "pyinstaller",
+    "version": "6.22.3",
+    "artifact": "pyinstaller-6.22.3-py3-none-macosx_10_13_universal2.whl",
+    "sha256": "052f4a1cd4f81092ccb7a18fe8ebc9ecf832a5917317e39fb3775af4e959b253",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/63/41/f90302845945abd4ed647933ff5ee7c6ac93983187be67f897b6cb613331/pyinstaller-6.22.3.tar.gz",
+      "sha256": "05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d",
+      "name": "pyinstaller-6.22.3.tar.gz"
+    }
+  },
+  {
+    "package": "pyinstaller-hooks-contrib",
+    "version": "2026.11",
+    "artifact": "pyinstaller_hooks_contrib-2026.11-py3-none-any.whl",
+    "sha256": "20709535dc4e30d19b1767097ce622f40e12c3112b88d084a1289d01f1183f1b",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/3f/e8/6b548b5b5a43e830406ba8bbcaffaa15e1488d4ea5f5abd774db96976d0b/pyinstaller_hooks_contrib-2026.11.tar.gz",
+      "sha256": "f7e95f6fccc8a7120464fb3cd2bcaad8e89009665290cedb1e72231fc0314de8",
+      "name": "pyinstaller_hooks_contrib-2026.11.tar.gz"
+    }
+  },
+  {
+    "package": "pyserial",
+    "version": "3.5",
+    "artifact": "pyserial-3.5-py2.py3-none-any.whl",
+    "sha256": "c4451db6ba391ca6ca299fb3ec7bae67a5c55dde170964c7a14ceefec02f2cf0",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/1e/7d/ae3f0a63f41e4d2f6cb66a5b57197850f919f59e558159a4dd3a818f5082/pyserial-3.5.tar.gz",
+      "sha256": "3c77e014170dfffbd816e6ffc205e9842efb10be9f58ec16d3e8675b4925cddb",
+      "name": "pyserial-3.5.tar.gz"
+    }
+  },
+  {
+    "package": "pyyaml",
+    "version": "6.0.5",
+    "artifact": "pyyaml-6.0.5-cp312-cp312-macosx_11_0_arm64.whl",
+    "sha256": "33484b3c959ab405a3b120f664b0d8eb6aeae302b4e3fe3eab0e558d9eac7b5c",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz",
+      "sha256": "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4",
+      "name": "pyyaml-6.0.5.tar.gz"
+    }
+  },
+  {
+    "package": "reedsolo",
+    "version": "1.7.0",
+    "artifact": "reedsolo-1.7.0-py3-none-any.whl",
+    "sha256": "2b6a3e402a1ee3e1eea3f932f81e6c0b7bbc615588074dca1dbbcdeb055002bd",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/f7/61/a67338cbecf370d464e71b10e9a31355f909d6937c3a8d6b17dd5d5beb5e/reedsolo-1.7.0.tar.gz",
+      "sha256": "c1359f02742751afe0f1c0de9f0772cc113835aa2855d2db420ea24393c87732",
+      "name": "reedsolo-1.7.0.tar.gz"
+    }
+  },
+  {
+    "package": "rich",
+    "version": "15.0.0",
+    "artifact": "rich-15.0.0-py3-none-any.whl",
+    "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/c0/8f/0722ca900cc807c13a6a0c696dacf35430f72e0ec571c4275d2371fca3e9/rich-15.0.0.tar.gz",
+      "sha256": "edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36",
+      "name": "rich-15.0.0.tar.gz"
+    }
+  },
+  {
+    "package": "rich-click",
+    "version": "1.9.9",
+    "artifact": "rich_click-1.9.9-py3-none-any.whl",
+    "sha256": "365e7a9d0adb42e41ea832a0a12e02c44c079a26536dee688125eb9814f97274",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/96/3e/5688fdd83aea416de336582a274f2bc8236b5c261b04c11e17bc262786ad/rich_click-1.9.9.tar.gz",
+      "sha256": "324cba7513cd4187ee92b2eef21f071714e45be062458c8b157bd7e0c81103e3",
+      "name": "rich_click-1.9.9.tar.gz"
+    }
+  },
+  {
+    "package": "setuptools",
+    "version": "84.2.1",
+    "artifact": "setuptools-84.2.1-py3-none-any.whl",
+    "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz",
+      "sha256": "3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
+      "name": "setuptools-84.2.1.tar.gz"
+    }
+  },
+  {
+    "package": "websockets",
+    "version": "17.4",
+    "artifact": "websockets-17.4-cp312-cp312-macosx_11_0_arm64.whl",
+    "sha256": "bcad49104711f88b2b7c3ba166de172857d837248205e541b044a552558fecc3",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/75/79/590c5f0cc7d1661195aeefccb0e342b79f4c77d368d526d028821a390332/websockets-17.4.tar.gz",
+      "sha256": "09d3939b70df0c8ad2da145ebd50978bccaee1d565e838b0e7921a34d38571eb",
+      "name": "websockets-17.4.tar.gz"
+    }
+  }
+]

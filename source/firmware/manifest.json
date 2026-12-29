@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "model": "Waveshare ESP32-S3-Touch-AMOLED-2.06",
+  "version": "0.2.2-public-candidate",
+  "flash_size": 33554432,
+  "release_ready": true,
+  "images": [
+    {
+      "offset": 0,
+      "filename": "bootloader.bin",
+      "size": 22288,
+      "sha256": "19df2f7942efa5ec8b674c164a613d11da795cef9e643ef8335b4538157d6bc0"
+    },
+    {
+      "offset": 32768,
+      "filename": "partition-table.bin",
+      "size": 3072,
+      "sha256": "7ce9c15e650ab3c814af0a68370daeeb207a3bd0e851b32ce8ceea9c76eebe29"
+    },
+    {
+      "offset": 1101824,
+      "filename": "ota-data.bin",
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+      "offset": 2097152,
+      "filename": "application.bin",
+      "size": 3558000,
+      "sha256": "66097bbc3895d09d1de5c276d3ba166e6d2703a2fd49a5b390da58056eb79a3e"
+    },
+    {
+      "offset": 10485760,
+      "filename": "starter.aacw",
+      "size": 1451234,
+      "sha256": "f444e5b59e3c945d6120f7e9b9ddb621a27cb9520cea3401af072bacc6c324dd"
+    }
+  ]
+}
